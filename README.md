@@ -8,7 +8,7 @@
 
 A healthcare web agency website for physicians, clinics and hospitals, built as a portfolio project. The agency sells bilingual clinic websites with appointment booking and local SEO, and the site proves it with a fully working clinic demo inside the page: visitors can search doctors, pick a department, book an appointment and switch the whole experience between English and Arabic right-to-left.
 
-**Live demo:** [View the live site](https://muse.ai/s/medsite-studio-healthcare-agency-xpxm6xyxozkxpuxzxp/CFKeCsOejnjEQFPqK6aCEey3GzrDQO2dg8FHNbRNx9Y)
+**Live demo:** [View the live site](https://muse.ai/s/medsite-studio-healthcare-agency-xpxm6xyxozkxpuxzxp/CFKeCsOejnjEQFPqK6aCEey3GzrDQO2dg8FHNbRNx9Y) | **Live Site:** https://kinzaliaqat80.github.io/medsite-studio-healthcare-agency/
 
 > Demo note: MedSite Studio, Al Noor Family Clinic, the doctors, prices and results shown are sample portfolio content. Booking, forms and the quote calculator run in the browser only; no data is sent anywhere and nothing is charged.
 
